@@ -1,0 +1,13 @@
+{
+  "sample_id": "kr-fa-05",
+  "source_sha256": "1df8d6e8871b83c5f6a3e7989caf67909cc4418b6d5ddc32b0ee6afb43743e77",
+  "wav_sha256": "b00a66236e47fbb6adc0595fa13d74b943ac6d7c1610253f955e43dd3cc95bbe",
+  "audio_signature": "55f69ac4c09f9ceaf285d0c0e1e3bf9ba225440ad60748831d34f6bfb72c86a3",
+  "sample_rate": 16000,
+  "channels": 1,
+  "samples": 162672,
+  "duration_s": 10.167,
+  "rms": 0.07624412793082673,
+  "near_clipping_fraction": 0.0,
+  "near_silence_fraction": 0.0037867610898003343
+}

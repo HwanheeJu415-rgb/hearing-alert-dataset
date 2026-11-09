@@ -1,0 +1,13 @@
+{
+  "sample_id": "kr-user-dl-07",
+  "source_sha256": "c72b60fb4654b619086453f954bc5a3e6510fead46cf5b73f7cdf9625078af71",
+  "wav_sha256": "b41848175b16071d882fae95b12e31ef7809e1b1a1c72bed9daab667897ff54b",
+  "audio_signature": "55f69ac4c09f9ceaf285d0c0e1e3bf9ba225440ad60748831d34f6bfb72c86a3",
+  "sample_rate": 16000,
+  "channels": 1,
+  "samples": 402077,
+  "duration_s": 25.1298125,
+  "rms": 0.007193836149992024,
+  "near_clipping_fraction": 0.0,
+  "near_silence_fraction": 0.07738567488316915
+}

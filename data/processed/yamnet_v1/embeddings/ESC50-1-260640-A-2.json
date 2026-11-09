@@ -1,0 +1,14 @@
+{
+  "source_sha256": "e624cb74542ef6bd6e4a9bbe340624db117da231111bcb87ef100f25dde8afb3",
+  "wav_sha256": "ee45336075601b738c55b9eb9a11a2a3de9b4abf9612fefd55f191bc5c2fddc0",
+  "feature_signature": "4f610fb26dec6f01ce4ae9baeaff832beebc6eae4218af7491dbbb8baf209474",
+  "sample_id": "ESC50-1-260640-A-2",
+  "embedding_sha256": "c33947f9fa551a3bc39253ad3fca02c3f3e7c5119dccf2c6f197223cacfcca82",
+  "patch_count": 10,
+  "dimension": 1024,
+  "yamnet": {
+    "handle": "https://tfhub.dev/google/yamnet/1",
+    "saved_model_sha256": "672af6e1e34fe15a42d45d70217fd39f97e10aef9b0effbf9b0bf7826fccd462"
+  },
+  "file_label_policy": "weak_file_label_applied_to_native_patches"
+}

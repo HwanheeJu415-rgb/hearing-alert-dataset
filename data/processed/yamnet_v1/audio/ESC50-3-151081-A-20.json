@@ -1,0 +1,13 @@
+{
+  "sample_id": "ESC50-3-151081-A-20",
+  "source_sha256": "48a0009a2b2f7e97d19c020c1292e17ee0775dc7537bca3109c4128fb17ac7de",
+  "wav_sha256": "62852212a3cc71c5f37059a3f0883a5bf907fe99b2f3ab35cfb50e7812a8ece8",
+  "audio_signature": "55f69ac4c09f9ceaf285d0c0e1e3bf9ba225440ad60748831d34f6bfb72c86a3",
+  "sample_rate": 16000,
+  "channels": 1,
+  "samples": 80000,
+  "duration_s": 5.0,
+  "rms": 0.10535617974229895,
+  "near_clipping_fraction": 0.0,
+  "near_silence_fraction": 0.00535
+}

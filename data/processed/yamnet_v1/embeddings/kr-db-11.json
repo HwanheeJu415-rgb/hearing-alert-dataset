@@ -1,0 +1,14 @@
+{
+  "source_sha256": "a47ea2e7250168d9a47e19a68ca624fb8db0c31658ae286ac47596419e11d44d",
+  "wav_sha256": "a7420af3274302383b3da753c6ee2161fd8ce4ada654bf5b13cc502685d0119f",
+  "feature_signature": "4f610fb26dec6f01ce4ae9baeaff832beebc6eae4218af7491dbbb8baf209474",
+  "sample_id": "kr-db-11",
+  "embedding_sha256": "c66403fb28015dd7b9e4ff4fd4e1f163934ef12b0c0177c65e1674c4b000070d",
+  "patch_count": 7,
+  "dimension": 1024,
+  "yamnet": {
+    "handle": "https://tfhub.dev/google/yamnet/1",
+    "saved_model_sha256": "672af6e1e34fe15a42d45d70217fd39f97e10aef9b0effbf9b0bf7826fccd462"
+  },
+  "file_label_policy": "weak_file_label_applied_to_native_patches"
+}

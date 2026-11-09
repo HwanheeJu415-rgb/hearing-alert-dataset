@@ -1,0 +1,13 @@
+{
+  "sample_id": "bsb-1153",
+  "source_sha256": "8ae57f2a4f0b48089e8975b5bbc282f2f98ecdb6352c4b981703240949e7af0f",
+  "wav_sha256": "95255eafbaa3065cb3c94728ba24f7fe045bef3498b86fb87ae341419dafa360",
+  "audio_signature": "55f69ac4c09f9ceaf285d0c0e1e3bf9ba225440ad60748831d34f6bfb72c86a3",
+  "sample_rate": 16000,
+  "channels": 1,
+  "samples": 627346,
+  "duration_s": 39.209125,
+  "rms": 0.208104790224046,
+  "near_clipping_fraction": 0.0,
+  "near_silence_fraction": 0.004429772406295728
+}

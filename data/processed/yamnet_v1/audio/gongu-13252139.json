@@ -1,0 +1,13 @@
+{
+  "sample_id": "gongu-13252139",
+  "source_sha256": "a325dc1f6f0b12f86fa57a40190851bf34fbe05f9bbfaa2b20cfb344aeff602b",
+  "wav_sha256": "4c9db131c47ae5cc31a8541aa29abb1a5f61bd7501a2ad7e21247c6d26929848",
+  "audio_signature": "55f69ac4c09f9ceaf285d0c0e1e3bf9ba225440ad60748831d34f6bfb72c86a3",
+  "sample_rate": 16000,
+  "channels": 1,
+  "samples": 85152,
+  "duration_s": 5.322,
+  "rms": 0.07366425894295012,
+  "near_clipping_fraction": 0.0,
+  "near_silence_fraction": 0.055629932356257045
+}
