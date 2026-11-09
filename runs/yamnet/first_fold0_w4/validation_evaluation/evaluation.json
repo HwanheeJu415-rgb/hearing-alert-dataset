@@ -1,0 +1,7 @@
+{
+  "split": "validation",
+  "classifier_sha256": "8a2f37c6a58cdd93013759cd5c8b10fbc800f4f082dca96e85aa34f9ad1f465a",
+  "run_sha256": "ccce183add97342a030d536ba3106d084aef02c5306bb6c361668490c2d7b69c",
+  "protocol_version": "ko-source-cv4-20261108-v1",
+  "notice": "Clip/source classification only; no event latency or deployment false alarms/hour measured."
+}

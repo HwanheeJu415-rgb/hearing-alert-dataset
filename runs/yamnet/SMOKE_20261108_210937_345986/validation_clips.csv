@@ -1,0 +1,6 @@
+﻿sample_id,split_group_id,label,label_id,target_domain,source_dataset,split,p_fire_alarm,p_doorbell,p_other,predicted_label,patch_count
+kr-db-06,yt-doorbell-06,doorbell,1,ko_target,YouTube-KR,validation,0.34912555835414194,0.3571958224197283,0.29367861922612976,doorbell,24
+kr-fa-01,yt-fire_alarm-01,fire_alarm,0,ko_target,YouTube-KR,validation,0.35046645821488437,0.335440923550177,0.3140926182349387,fire_alarm,28
+kr-user-dl-04,user-audio-645f5da1b25d0a12,other,2,ko_target,User-supplied-KR,validation,0.19294413988372053,0.38610091428780924,0.42095494582847015,other,20
+ESC50-4-102871-A-42,ESC50-source-102871,other,2,general,ESC-50,validation,0.2818164841514706,0.2566295375819382,0.46155397826659117,other,10
+ESC50-4-102844-A-49,ESC50-source-102844,other,2,general,ESC-50,validation,0.47873705661116883,0.1926023484393473,0.32866059494948396,fire_alarm,10

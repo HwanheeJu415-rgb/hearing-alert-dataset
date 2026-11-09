@@ -1,0 +1,155 @@
+{
+  "clips": {
+    "count": 34,
+    "accuracy": 0.5294117647058824,
+    "macro_f1": 0.4603174603174604,
+    "loss": 1.034175083086249,
+    "classes": {
+      "fire_alarm": {
+        "precision": 0.4666666666666667,
+        "recall": 0.5384615384615384,
+        "f1": 0.5,
+        "support": 13,
+        "correct": 7,
+        "predicted": 15
+      },
+      "doorbell": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1": 0.7142857142857143,
+        "support": 16,
+        "correct": 10,
+        "predicted": 12
+      },
+      "other": {
+        "precision": 0.14285714285714285,
+        "recall": 0.2,
+        "f1": 0.16666666666666666,
+        "support": 5,
+        "correct": 1,
+        "predicted": 7
+      }
+    },
+    "confusion_matrix": [
+      [
+        7,
+        2,
+        4
+      ],
+      [
+        4,
+        10,
+        2
+      ],
+      [
+        4,
+        0,
+        1
+      ]
+    ]
+  },
+  "groups": {
+    "count": 34,
+    "accuracy": 0.5294117647058824,
+    "macro_f1": 0.4603174603174604,
+    "loss": 1.034175083086249,
+    "classes": {
+      "fire_alarm": {
+        "precision": 0.4666666666666667,
+        "recall": 0.5384615384615384,
+        "f1": 0.5,
+        "support": 13,
+        "correct": 7,
+        "predicted": 15
+      },
+      "doorbell": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1": 0.7142857142857143,
+        "support": 16,
+        "correct": 10,
+        "predicted": 12
+      },
+      "other": {
+        "precision": 0.14285714285714285,
+        "recall": 0.2,
+        "f1": 0.16666666666666666,
+        "support": 5,
+        "correct": 1,
+        "predicted": 7
+      }
+    },
+    "confusion_matrix": [
+      [
+        7,
+        2,
+        4
+      ],
+      [
+        4,
+        10,
+        2
+      ],
+      [
+        4,
+        0,
+        1
+      ]
+    ]
+  },
+  "domestic_groups": {
+    "count": 34,
+    "accuracy": 0.5294117647058824,
+    "macro_f1": 0.4603174603174604,
+    "loss": 1.034175083086249,
+    "classes": {
+      "fire_alarm": {
+        "precision": 0.4666666666666667,
+        "recall": 0.5384615384615384,
+        "f1": 0.5,
+        "support": 13,
+        "correct": 7,
+        "predicted": 15
+      },
+      "doorbell": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1": 0.7142857142857143,
+        "support": 16,
+        "correct": 10,
+        "predicted": 12
+      },
+      "other": {
+        "precision": 0.14285714285714285,
+        "recall": 0.2,
+        "f1": 0.16666666666666666,
+        "support": 5,
+        "correct": 1,
+        "predicted": 7
+      }
+    },
+    "confusion_matrix": [
+      [
+        7,
+        2,
+        4
+      ],
+      [
+        4,
+        10,
+        2
+      ],
+      [
+        4,
+        0,
+        1
+      ]
+    ]
+  },
+  "domestic_target_macro_recall": 0.5817307692307692,
+  "overseas_other_clip_count": 0,
+  "overseas_other_clip_false_positives": 0,
+  "overseas_other_clip_fpr": null,
+  "domestic_doorlock_group_count": 5,
+  "domestic_doorlock_false_positive_groups": 4
+}

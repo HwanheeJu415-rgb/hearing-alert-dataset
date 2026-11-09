@@ -1,0 +1,113 @@
+{
+  "imported": 12,
+  "by_label": {
+    "doorbell": 5,
+    "other": 7
+  },
+  "manifest_rows": 47,
+  "registry_rows": 50,
+  "duplicates": [
+    {
+      "sample_id": "kr-user-dl-06",
+      "duplicate_of": "kr-user-dl-02"
+    }
+  ],
+  "mapping": [
+    {
+      "original": "초인종.m4a",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\doorbell\\kr_user_doorbell_01.m4a",
+      "sample_id": "kr-user-db-01",
+      "label": "doorbell",
+      "sha256": "3A24129A60F8D5F5157BAF27397EC49671D74BC3EC3018FB1BEBF8CEF0FA94EC",
+      "duration_s": "6.890667"
+    },
+    {
+      "original": "초인종_김용준.m4a",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\doorbell\\kr_user_doorbell_02.m4a",
+      "sample_id": "kr-user-db-02",
+      "label": "doorbell",
+      "sha256": "E601DEB6D103415E234B6B624363B9A1F1EB7C6B9A36564DFECF983FF1B738F0",
+      "duration_s": "6.037250"
+    },
+    {
+      "original": "초인종_삼서진.m4a",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\doorbell\\kr_user_doorbell_03.m4a",
+      "sample_id": "kr-user-db-03",
+      "label": "doorbell",
+      "sha256": "18E96A8B700505B5C0F95BDD4DCFE18BAD3D54F5795A576EDC52FACD9F9308F6",
+      "duration_s": "6.719896"
+    },
+    {
+      "original": "초인종2.m4a",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\doorbell\\kr_user_doorbell_04.m4a",
+      "sample_id": "kr-user-db-04",
+      "label": "doorbell",
+      "sha256": "63D15CB5A8241E471730FDF59983616EBAF090BD229E32B35AB49AC9E253FE6A",
+      "duration_s": "17.642667"
+    },
+    {
+      "original": "초인종소리.m4a",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\doorbell\\kr_user_doorbell_05.m4a",
+      "sample_id": "kr-user-db-05",
+      "label": "doorbell",
+      "sha256": "4EA45183833AFF5AB8AE20332B17C5BC148263824408CCB8FAF9955A3829D1AA",
+      "duration_s": "9.536000"
+    },
+    {
+      "original": "others_도어락 1.mp3",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\other\\kr_user_doorlock_01.mp3",
+      "sample_id": "kr-user-dl-01",
+      "label": "other",
+      "sha256": "14629EF88ABFC6AAC1B9F2A8B4FC905CEE612C56F29A93602E40BEBC0B620542",
+      "duration_s": "5.616292"
+    },
+    {
+      "original": "others_도어락 2.mp3",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\other\\kr_user_doorlock_02.mp3",
+      "sample_id": "kr-user-dl-02",
+      "label": "other",
+      "sha256": "33FF16CBAC2DC28B01D2B01F2E0E30441BD8D3512C1FC1CA479E01981B369D18",
+      "duration_s": "24.137125"
+    },
+    {
+      "original": "others_도어락 3.mp3",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\other\\kr_user_doorlock_03.mp3",
+      "sample_id": "kr-user-dl-03",
+      "label": "other",
+      "sha256": "FC20A7641B51EA33CAF8A2B2311B1EC1A5DF3C0845B5571EB613796AE57C45A1",
+      "duration_s": "5.224458"
+    },
+    {
+      "original": "others_도어락 4.mp3",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\other\\kr_user_doorlock_04.mp3",
+      "sample_id": "kr-user-dl-04",
+      "label": "other",
+      "sha256": "645F5DA1B25D0A12C9A31659FF1AB9B00870EA0CDCD5391C5244FFCD89E5A38C",
+      "duration_s": "10.031000"
+    },
+    {
+      "original": "others_도어락 5.mp3",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\other\\kr_user_doorlock_05.mp3",
+      "sample_id": "kr-user-dl-05",
+      "label": "other",
+      "sha256": "598589B7EEFB8F5B3D172875EC2FF148D7AE70E1CC3023E3AB41AAD2D9270856",
+      "duration_s": "11.258750"
+    },
+    {
+      "original": "others_도어락 6.mp3",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\other\\kr_user_doorlock_06.mp3",
+      "sample_id": "kr-user-dl-06",
+      "label": "other",
+      "sha256": "33FF16CBAC2DC28B01D2B01F2E0E30441BD8D3512C1FC1CA479E01981B369D18",
+      "duration_s": "24.137125"
+    },
+    {
+      "original": "others_도어락 7.mp3",
+      "destination": "C:\\Users\\Ju Hwanhee\\OneDrive\\문서\\ChatGPT\\캡스톤\\data\\raw\\private\\other\\kr_user_doorlock_07.mp3",
+      "sample_id": "kr-user-dl-07",
+      "label": "other",
+      "sha256": "C72B60FB4654B619086453F954BC5A3E6510FEAD46CF5B73F7CDF9625078AF71",
+      "duration_s": "25.129792"
+    }
+  ]
+}

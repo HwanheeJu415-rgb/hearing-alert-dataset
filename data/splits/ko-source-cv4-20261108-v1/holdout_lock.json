@@ -1,0 +1,181 @@
+{
+  "version": "ko-source-cv4-20261108-v1",
+  "seed": 42,
+  "config_hash": "5782dfee963ebef12874e6817dbe62902e543ddf619b1517bede5eabaf4ef701",
+  "input_identity": "c0f6ce0207af192b03cf846a6763848b85556407b63ca3c1dbfd749f2f4f06c5",
+  "rule": "metadata-stratified deterministic SHA256 ranking; no model scores or audio inspection used",
+  "assignments": {
+    "kr-fa-15": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-fa-10": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-fa-17": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-fa-04": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-fa-09": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-fa-06": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-fa-03": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-fa-08": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-fa-12": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-fa-02": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-fa-05": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-fa-13": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-fa-14": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-fa-11": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-fa-16": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-fa-07": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-fa-01": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-db-03": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-db-14": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-db-05": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-user-db-04": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-db-12": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-db-08": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-db-10": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-db-11": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-db-06": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-db-04": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-db-15": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-db-09": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-db-13": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-db-01": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-db-07": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-db-02": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-user-db-01": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-user-db-03": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-user-db-05": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-user-db-02": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-user-dl-01": {
+      "test": true,
+      "cv_fold": null
+    },
+    "kr-user-dl-04": {
+      "test": false,
+      "cv_fold": 0
+    },
+    "kr-user-dl-07": {
+      "test": false,
+      "cv_fold": 1
+    },
+    "kr-user-dl-03": {
+      "test": false,
+      "cv_fold": 2
+    },
+    "kr-user-dl-02": {
+      "test": false,
+      "cv_fold": 3
+    },
+    "kr-user-dl-05": {
+      "test": false,
+      "cv_fold": 0
+    }
+  }
+}

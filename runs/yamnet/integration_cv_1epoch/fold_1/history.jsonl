@@ -1,0 +1,1 @@
+{"epoch": 1, "train_loss": 1.5446381568908691, "val_group_loss": 0.9886443202443717, "val_domestic_target_recall": 0.7083333333333333, "val_macro_f1": 0.27910139505884185, "val_overseas_other_fpr": 0.4949748743718593, "val_doorlock_fp": 1, "validation_guards_passed": false}

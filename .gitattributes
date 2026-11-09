@@ -1,0 +1,5 @@
+# Run metadata stores SHA-256 of the split file bytes.
+data/** -text
+runs/** -text
+handoff/** -text
+SHA256SUMS text eol=lf

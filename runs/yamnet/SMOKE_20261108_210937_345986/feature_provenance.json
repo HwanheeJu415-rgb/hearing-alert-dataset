@@ -1,0 +1,62 @@
+[
+  {
+    "sample_id": "bsb-2880",
+    "source_sha256": "42099386c5735788c050c64909b50de6fddc628c31d4c6235d2d7613dec2cf30",
+    "embedding_sha256": "0fb96116491316850224d8c5c01f24dbb1aadbf07d0393056cf4e9b8851d7d96"
+  },
+  {
+    "sample_id": "kr-db-01",
+    "source_sha256": "86be1512e7dbb91484ca43664354104570b6c4eb7bd6707c0b83aa452b42a673",
+    "embedding_sha256": "45fc4591fa4cf9ca20df1f410723488693b33cffaa1b82ee318af3cb854f5e83"
+  },
+  {
+    "sample_id": "bsb-1153",
+    "source_sha256": "8ae57f2a4f0b48089e8975b5bbc282f2f98ecdb6352c4b981703240949e7af0f",
+    "embedding_sha256": "949515fcf30b2d7d746712409b76634e76d2d66abd2bd2cc48f87a365c16c0f5"
+  },
+  {
+    "sample_id": "kr-fa-02",
+    "source_sha256": "2960e54e5543584d1c14181642e2c540ce8164fb969f8868b6306edafefa1fff",
+    "embedding_sha256": "9a6caff4180d34e38b083c50925a71711fba382378d0a8b5f21f2938e0686cc3"
+  },
+  {
+    "sample_id": "kr-user-dl-02",
+    "source_sha256": "33ff16cbac2dc28b01d2b01f2e0e30441bd8d3512c1fc1ca479e01981b369d18",
+    "embedding_sha256": "65f642b03a3200db613788d347bcbc8d98b38a9271825846fb56c5ea797a33c1"
+  },
+  {
+    "sample_id": "ESC50-1-101336-A-30",
+    "source_sha256": "e738266e395e378102f74e0920b05ff5937543788420d5b2a6b8d3df8bdb3910",
+    "embedding_sha256": "1f97001ac28bf2148f7855777da9f4f531440953e0abafe1f6293b5603eb3107"
+  },
+  {
+    "sample_id": "ESC50-1-100032-A-0",
+    "source_sha256": "f40a849a2375c8c63312a73dd2dd6c74007301fcc21b4be2ece29a642831e3d8",
+    "embedding_sha256": "edc2f80fc4d4a4dffe00f8e233c1fc3419a9020cc4aced44d00c2b399c3fa4b8"
+  },
+  {
+    "sample_id": "kr-db-06",
+    "source_sha256": "58530e7943f568d4bedbc6d959a425dab0f6a78ced72a25c79a363d9f277a3e7",
+    "embedding_sha256": "581509c1d6288fb5633205f203064c0a828112d3129030076075249bfda415eb"
+  },
+  {
+    "sample_id": "kr-fa-01",
+    "source_sha256": "c18d58fa98f1159aa8a87255f496173033d532cb9c179e4cb1da586be20bad1a",
+    "embedding_sha256": "164b8b68296b8bc1bb151dd2e0e16570a8b9db7ea8d011f9eca4d6cbaa96635e"
+  },
+  {
+    "sample_id": "kr-user-dl-04",
+    "source_sha256": "645f5da1b25d0a12c9a31659ff1ab9b00870ea0cdcd5391c5244ffcd89e5a38c",
+    "embedding_sha256": "2dcd6839a6a415f818a3e5eadd6695c4c210338a09b696f7d821b23072707982"
+  },
+  {
+    "sample_id": "ESC50-4-102871-A-42",
+    "source_sha256": "9dabae27ebcd55cc16ea57e813fc1984ec444159b62f246c0399cb4f920454ea",
+    "embedding_sha256": "bace54b94c88126e6e8e21b6303a92e0d31d937ddd38d91a1163a55a530f3456"
+  },
+  {
+    "sample_id": "ESC50-4-102844-A-49",
+    "source_sha256": "88b8095737537853469f06c3d920fe29b91588e48e5bd687f6938cf1bbb3b438",
+    "embedding_sha256": "ffc8d8f2c56a87c75dd1ea040c23d32da1931f63c82faf913d43edc923bc8441"
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "kind": "cv",
+  "protocol_version": "ko-source-cv4-20261108-v1",
+  "baseline": {
+    "version": "yamnet-baseline-v1",
+    "protocol_path": "config/training_protocol_v1.json",
+    "processed_dir": "data/processed/yamnet_v1",
+    "runs_dir": "runs/yamnet",
+    "model_handle": "https://tfhub.dev/google/yamnet/1",
+    "sample_rate": 16000,
+    "minimum_samples": 15600,
+    "embedding_dimension": 1024,
+    "embedding_unit": "native_yamnet_patch_0.96s_hop_0.48s",
+    "short_audio_policy": "right_zero_pad_to_15600_samples",
+    "amplitude_policy": "PCM16_to_float32_divide_32768_no_peak_normalization",
+    "file_label_policy": "weak_file_label_applied_to_native_patches",
+    "clip_prediction": "arithmetic_mean_of_patch_softmax_probabilities",
+    "group_prediction": "arithmetic_mean_of_clip_probabilities_within_source_group",
+    "hidden_units": 128,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "max_epochs": 30,
+    "patience": 8,
+    "validation_guards": {
+      "max_overseas_other_clip_fpr": 0.05,
+      "max_domestic_doorlock_false_positive_groups": 0,
+      "note": "Provisional checkpoint-selection limits, not validated product requirements."
+    },
+    "augmentation": "none_for_first_cached_embedding_baseline",
+    "wandb_mode": "disabled"
+  },
+  "options": {
+    "seed": 42,
+    "domestic_weight": 4,
+    "epochs": 1,
+    "patience": 8,
+    "batch_size": 30,
+    "steps_per_epoch": 1,
+    "learning_rate": 0.001,
+    "wandb_mode": "disabled",
+    "validation_guards": {
+      "max_overseas_other_clip_fpr": 0.05,
+      "max_domestic_doorlock_false_positive_groups": 0,
+      "note": "Provisional checkpoint-selection limits, not validated product requirements."
+    }
+  },
+  "feature_signature": "4f610fb26dec6f01ce4ae9baeaff832beebc6eae4218af7491dbbb8baf209474",
+  "folds": [
+    {
+      "fold": 0,
+      "best_epoch": 1,
+      "validation_guards_passed": false,
+      "domestic_target_recall": 0.625,
+      "overseas_other_fpr": 0.8316582914572864
+    },
+    {
+      "fold": 1,
+      "best_epoch": 1,
+      "validation_guards_passed": false,
+      "domestic_target_recall": 0.7083333333333333,
+      "overseas_other_fpr": 0.4949748743718593
+    },
+    {
+      "fold": 2,
+      "best_epoch": 1,
+      "validation_guards_passed": false,
+      "domestic_target_recall": 0.5416666666666666,
+      "overseas_other_fpr": 0.9195979899497487
+    },
+    {
+      "fold": 3,
+      "best_epoch": 1,
+      "validation_guards_passed": false,
+      "domestic_target_recall": 0.375,
+      "overseas_other_fpr": 0.23869346733668342
+    }
+  ],
+  "domestic_target_recall_mean": 0.5625,
+  "domestic_target_recall_std": 0.14231876063832774,
+  "refit_epochs": 1,
+  "notice": "Select weights using development metrics only; overseas validation is reused and is not OOF."
+}

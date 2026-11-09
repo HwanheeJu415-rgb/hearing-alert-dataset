@@ -1,0 +1,2 @@
+{"epoch": 1, "train_loss": 1.2608587741851807, "val_group_loss": 1.009522785873407, "val_domestic_target_recall": 0.5, "val_macro_f1": 0.43333333333333335, "val_overseas_other_fpr": 0.5, "val_doorlock_fp": 0, "validation_guards_passed": false}
+{"epoch": 2, "train_loss": 0.6584141254425049, "val_group_loss": 0.9658153647470037, "val_domestic_target_recall": 1.0, "val_macro_f1": 0.8222222222222223, "val_overseas_other_fpr": 0.5, "val_doorlock_fp": 0, "validation_guards_passed": false}

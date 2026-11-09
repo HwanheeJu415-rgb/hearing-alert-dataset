@@ -1,0 +1,158 @@
+{
+  "version": "ko-source-cv4-20261108-v1",
+  "seed": 42,
+  "input_identity": "c0f6ce0207af192b03cf846a6763848b85556407b63ca3c1dbfd749f2f4f06c5",
+  "primary_rows": 47,
+  "excluded_duplicates": [
+    "kr-user-dl-06"
+  ],
+  "domestic_unique_counts": {
+    "doorbell": 20,
+    "fire_alarm": 17,
+    "other": 6
+  },
+  "esc50_source_repairs": [
+    {
+      "sample_id": "ESC50-4-209698-A-37",
+      "source_recording_id": "209698",
+      "from": "validation",
+      "to": "test"
+    },
+    {
+      "sample_id": "ESC50-4-234879-A-6",
+      "source_recording_id": "234879",
+      "from": "validation",
+      "to": "test"
+    }
+  ],
+  "esc50_counts": {
+    "train": 1200,
+    "validation": 398,
+    "test": 402
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "total_counts": {
+        "train": 1227,
+        "test": 411,
+        "validation": 408
+      },
+      "domestic_counts": {
+        "doorbell/train": 12,
+        "doorbell/test": 4,
+        "doorbell/validation": 4,
+        "fire_alarm/validation": 4,
+        "fire_alarm/train": 9,
+        "fire_alarm/test": 4,
+        "other/test": 1,
+        "other/train": 3,
+        "other/validation": 2
+      },
+      "pool_probabilities": {
+        "auxiliary_target": 0.022342342342342343,
+        "domestic_target": 0.6443243243243243,
+        "domestic_doorlock": 0.03333333333333333,
+        "overseas_general": 0.2000000000000012,
+        "overseas_confuser": 0.0999999999999998
+      }
+    },
+    {
+      "fold": 1,
+      "total_counts": {
+        "train": 1229,
+        "validation": 406,
+        "test": 411
+      },
+      "domestic_counts": {
+        "doorbell/validation": 4,
+        "doorbell/train": 12,
+        "doorbell/test": 4,
+        "fire_alarm/train": 10,
+        "fire_alarm/validation": 3,
+        "fire_alarm/test": 4,
+        "other/test": 1,
+        "other/train": 4,
+        "other/validation": 1
+      },
+      "pool_probabilities": {
+        "auxiliary_target": 0.02146341463414634,
+        "domestic_target": 0.6452032520325202,
+        "domestic_doorlock": 0.03333333333333333,
+        "overseas_general": 0.2000000000000012,
+        "overseas_confuser": 0.0999999999999998
+      }
+    },
+    {
+      "fold": 2,
+      "total_counts": {
+        "train": 1229,
+        "test": 411,
+        "validation": 406
+      },
+      "domestic_counts": {
+        "doorbell/train": 12,
+        "doorbell/test": 4,
+        "doorbell/validation": 4,
+        "fire_alarm/train": 10,
+        "fire_alarm/validation": 3,
+        "fire_alarm/test": 4,
+        "other/test": 1,
+        "other/train": 4,
+        "other/validation": 1
+      },
+      "pool_probabilities": {
+        "auxiliary_target": 0.02146341463414634,
+        "domestic_target": 0.6452032520325202,
+        "domestic_doorlock": 0.03333333333333333,
+        "overseas_general": 0.2000000000000012,
+        "overseas_confuser": 0.0999999999999998
+      }
+    },
+    {
+      "fold": 3,
+      "total_counts": {
+        "train": 1229,
+        "validation": 406,
+        "test": 411
+      },
+      "domestic_counts": {
+        "doorbell/train": 12,
+        "doorbell/validation": 4,
+        "doorbell/test": 4,
+        "fire_alarm/train": 10,
+        "fire_alarm/test": 4,
+        "fire_alarm/validation": 3,
+        "other/test": 1,
+        "other/validation": 1,
+        "other/train": 4
+      },
+      "pool_probabilities": {
+        "auxiliary_target": 0.02146341463414634,
+        "domestic_target": 0.6452032520325202,
+        "domestic_doorlock": 0.03333333333333333,
+        "overseas_general": 0.2000000000000012,
+        "overseas_confuser": 0.0999999999999998
+      }
+    }
+  ],
+  "refit_counts": {
+    "train": 1237,
+    "test": 411,
+    "validation": 398
+  },
+  "checks": [
+    "audio_paths_exist",
+    "labels_fixed",
+    "known_duplicates_verified_and_excluded",
+    "group_and_original_source_disjoint",
+    "same_test_across_folds",
+    "training_sampler_probabilities_normalized",
+    "test_not_in_sampler"
+  ],
+  "limitations": [
+    "file-class review does not assert event timestamps",
+    "clip counts do not establish event counts or deployment false alarms per hour",
+    "source independence is user-confirmed; household/device identities remain unrecorded"
+  ]
+}

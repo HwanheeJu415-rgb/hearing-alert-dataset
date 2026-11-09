@@ -1,0 +1,13 @@
+﻿sample_id,relative_path,label,label_id,target_domain,source_dataset,source_recording_id,split_group_id,split,split_version,cv_fold,sampler_pool
+bsb-2880,data/raw/private/doorbell/bigsoundbank_doorbell_8_2880.mp3,doorbell,1,general,BigSoundBank,2880,BigSoundBank-2880,train,ko-source-cv4-20261108-v1,,auxiliary_target
+kr-db-01,data/raw/private/doorbell/kr_yt_doorbell_01.mp3,doorbell,1,ko_target,YouTube-KR,yt-doorbell-01,yt-doorbell-01,train,ko-source-cv4-20261108-v1,1,domestic_target
+bsb-1153,data/raw/private/fire_alarm/bigsoundbank_smoke_detector_alarm_3_1153.mp3,fire_alarm,0,general,BigSoundBank,1153,BigSoundBank-1153,train,ko-source-cv4-20261108-v1,,auxiliary_target
+kr-fa-02,data/raw/private/fire_alarm/kr_yt_fire_alarm_02.mp3,fire_alarm,0,ko_target,YouTube-KR,yt-fire_alarm-02,yt-fire_alarm-02,train,ko-source-cv4-20261108-v1,1,domestic_target
+kr-user-dl-02,data/raw/private/other/kr_user_doorlock_02.mp3,other,2,ko_target,User-supplied-KR,user-audio-33ff16cbac2dc28b,user-audio-33ff16cbac2dc28b,train,ko-source-cv4-20261108-v1,3,domestic_doorlock
+ESC50-1-101336-A-30,data/cache/ESC-50/ESC-50-master/audio/1-101336-A-30.wav,other,2,general,ESC-50,101336,ESC50-source-101336,train,ko-source-cv4-20261108-v1,,overseas_confuser
+ESC50-1-100032-A-0,data/cache/ESC-50/ESC-50-master/audio/1-100032-A-0.wav,other,2,general,ESC-50,100032,ESC50-source-100032,train,ko-source-cv4-20261108-v1,,overseas_general
+kr-db-06,data/raw/private/doorbell/kr_yt_doorbell_06.mp3,doorbell,1,ko_target,YouTube-KR,yt-doorbell-06,yt-doorbell-06,validation,ko-source-cv4-20261108-v1,0,domestic_target
+kr-fa-01,data/raw/private/fire_alarm/kr_yt_fire_alarm_01.mp3,fire_alarm,0,ko_target,YouTube-KR,yt-fire_alarm-01,yt-fire_alarm-01,validation,ko-source-cv4-20261108-v1,0,domestic_target
+kr-user-dl-04,data/raw/private/other/kr_user_doorlock_04.mp3,other,2,ko_target,User-supplied-KR,user-audio-645f5da1b25d0a12,user-audio-645f5da1b25d0a12,validation,ko-source-cv4-20261108-v1,0,domestic_doorlock
+ESC50-4-102871-A-42,data/cache/ESC-50/ESC-50-master/audio/4-102871-A-42.wav,other,2,general,ESC-50,102871,ESC50-source-102871,validation,ko-source-cv4-20261108-v1,,overseas_confuser
+ESC50-4-102844-A-49,data/cache/ESC-50/ESC-50-master/audio/4-102844-A-49.wav,other,2,general,ESC-50,102844,ESC50-source-102844,validation,ko-source-cv4-20261108-v1,,overseas_general
