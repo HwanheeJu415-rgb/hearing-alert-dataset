@@ -17,3 +17,7 @@
 ESC-50 원본은 팀 저장소 안내에 지정된 공식 커밋에서 복원합니다. 학습 코드가 캐시를 읽을 때 임베딩과 원본 음원의 해시를 대조합니다.
 
 Ubuntu에서 `git pull`로 이 저장소를 갱신하고 `sha256sum -c SHA256SUMS`를 실행합니다. [Ubuntu 복원 안내](https://github.com/kesjosh01/hearing-alert-system/blob/codex/hwanhee-model-training/ml/training/yamnet/UBUNTU.md)의 `cp -a "$dataset/data/." data/` 명령을 다시 실행하면 기존 프로젝트에도 캐시가 복원됩니다. 환경과 원본 경로가 준비되면 `prepare` 없이 `python -m sound_baseline train`을 실행할 수 있습니다. 고정 test 음원 411개의 특징은 최종 평가 단계에서 별도로 추출합니다.
+
+## 2026-12-01 국내 사이렌 및 초인종 시연 세트
+
+가정 초인종 AMR 1개를 추가해 위 초기 원본 47개와 합해 48개가 되었습니다. 국내 화재 음원 17개를 검토하고 2개에서 순수 사이렌의 반복 21주기를 추출했습니다. [선택 구간, 파형, 파일 목록과 학습 범위](data/domestic_siren_20261201/README.md)
