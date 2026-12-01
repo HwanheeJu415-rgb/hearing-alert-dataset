@@ -1,4 +1,4 @@
-"""Rebuild phase-aligned PCM16 cycles from the two reviewed siren intervals."""
+"""Rebuild phase-aligned PCM16 cycles from the reviewed siren intervals."""
 import csv
 import hashlib
 import subprocess
@@ -46,6 +46,10 @@ def extract(number, first, last, low, high, gap, sign):
     periods = np.diff(cuts) / RATE
     if len(periods) < 2 or np.max(abs(periods / np.median(periods) - 1)) > .08:
         raise ValueError(f"Unstable or insufficient repetition in {src.name}")
+    yield from save_cycles(number, src, pcm, cuts)
+
+
+def save_cycles(number, src, pcm, cuts):
     for index, (a, b) in enumerate(zip(cuts, cuts[1:]), 1):
         clip = pcm[a:b]
         frames = np.lib.stride_tricks.sliding_window_view(clip.astype(float)/32768, 320)[::160]
@@ -58,9 +62,26 @@ def extract(number, first, last, low, high, gap, sign):
                f"{(b-a)/RATE:.6f}", f"{min_db:.2f}", sha(path)]
 
 
+def slow_sweep():
+    src = ROOT / "data/raw/private/fire_alarm/kr_yt_fire_alarm_10.mp3"
+    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(src), "-ac", "1",
+                                   "-ar", str(RATE), "-f", "s16le", "-"])
+    pcm = np.frombuffer(raw, dtype="<i2")
+    start = round(2.1 * RATE)
+    chunk = pcm[start:round(8.0 * RATE)].astype(float)
+    f, t, power = spectrogram(chunk, RATE, nperseg=512, noverlap=496, nfft=4096)
+    band = (f >= 250) & (f <= 655)
+    ridge = savgol_filter(medfilt(f[band][power[band].argmax(axis=0)], 17), 61, 2)
+    crossings = np.flatnonzero((ridge[:-1] < 450) & (ridge[1:] >= 450)) + 1
+    if len(crossings) != 2:
+        raise ValueError("Expected two rising 450 Hz crossings in the reviewed interval")
+    cuts = np.rint(t[crossings] * RATE).astype(int) + start
+    yield from save_cycles(10, src, pcm, cuts)
+
+
 if __name__ == "__main__":
     (OUT / "cycles").mkdir(parents=True, exist_ok=True)
-    rows = [row for region in REGIONS for row in extract(*region)]
+    rows = [row for region in REGIONS for row in extract(*region)] + list(slow_sweep())
     with (OUT / "cycles.csv").open("w", newline="") as file:
         writer = csv.writer(file)
         writer.writerow(["path", "source_group", "source_sha256", "start_sample_16k",
