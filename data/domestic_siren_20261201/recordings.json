@@ -647,5 +647,27 @@
     "start": 7,
     "end": 16.5,
     "group": "yt-fire_alarm-07"
+  },
+  {
+    "id": "fire_10_001",
+    "file": "data/domestic_siren_20261201/cycles/fire_10_001.wav",
+    "location": "dataset",
+    "sha256": "c6bd553d4277ea4f173b9aa0ab7930b619ee016942eff8a3629b3feeb7f41e67",
+    "label": "fire_alarm",
+    "role": "cycle",
+    "start": 0,
+    "end": null,
+    "group": "yt-fire_alarm-10"
+  },
+  {
+    "id": "fire-10-continuous",
+    "file": "data/raw/private/fire_alarm/kr_yt_fire_alarm_10.mp3",
+    "location": "dataset",
+    "sha256": "719ad4565574c6d07aab31ab2064b787e7160514337f93df985841c9d0d70c32",
+    "label": "fire_alarm",
+    "role": "fit",
+    "start": 2.404,
+    "end": 7.407,
+    "group": "yt-fire_alarm-10"
   }
 ]
